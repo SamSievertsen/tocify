@@ -1,5 +1,9 @@
 name: Setup check
 
+# CANARY COPY (Sam's digest only): runs the newest engine code (main), so every change
+# reaches Sam before anyone else. Everyone else's copy runs v1. After a good run here,
+# promote with:  git tag -f v1   then   git push -f origin v1
+
 # Press "Run workflow" to get a green/red checklist of everything your digest needs,
 # with exactly where to click for anything that is red. Safe to run any time.
 
@@ -12,5 +16,7 @@ permissions:
 
 jobs:
   check:
-    uses: SamSievertsen/tocify-engine/.github/workflows/setup-check.yml@v1
+    uses: SamSievertsen/tocify-engine/.github/workflows/setup-check.yml@main
+    with:
+      engine_ref: main
     secrets: inherit
