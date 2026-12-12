@@ -1,0 +1,17 @@
+name: Draft my settings
+
+# Reads your research description and journals in my-digest.md, drafts everything else,
+# checks every journal and search against PubMed, and opens a pull request for you to
+# review. Nothing changes until you merge it. You can run this again any time.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  draft:
+    uses: SamSievertsen/tocify-engine/.github/workflows/draft-settings.yml@v1
+    secrets: inherit

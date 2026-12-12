@@ -1,0 +1,37 @@
+name: Weekly digest
+
+# Builds your digest every Monday and publishes it to your website.
+# All the work happens in the shared tocify engine, so fixes reach you automatically.
+# You should never need to edit this file.
+
+on:
+  schedule:
+    - cron: "0 15 * * 1"   # Mondays 15:00 UTC (7am Pacific in winter, 8am in summer)
+  workflow_dispatch:
+    inputs:
+      practice_run:
+        description: "Practice run: skip the AI and score by keywords only (for testing)"
+        type: boolean
+        default: false
+      website_only:
+        description: "Only rebuild the website from your current files (no new digest)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: weekly-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    uses: SamSievertsen/tocify-engine/.github/workflows/run-digest.yml@v1
+    with:
+      dry_run: ${{ inputs.practice_run == true }}
+      publish_only: ${{ inputs.website_only == true }}
+    secrets: inherit

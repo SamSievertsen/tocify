@@ -1,0 +1,16 @@
+name: Setup check
+
+# Press "Run workflow" to get a green/red checklist of everything your digest needs,
+# with exactly where to click for anything that is red. Safe to run any time.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  check:
+    uses: SamSievertsen/tocify-engine/.github/workflows/setup-check.yml@v1
+    secrets: inherit
