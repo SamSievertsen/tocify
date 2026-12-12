@@ -30,120 +30,81 @@ I am a psychological scientist studying suicidality, with a primary focus on ped
 <!-- Papers are sorted into these, in this order of priority. Keywords help the right
      papers reach the AI. Minimum score: higher means fewer, stricter picks. -->
 
-### Suicide & self-harm
+### Youth Suicide EMA Prediction
 
-Suicidal ideation, behavior, attempts, self-harm, NSSI, crisis services, means safety, suicide prevention or intervention, and suicide epidemiology. Boost heavily for pediatric and adolescent samples, and for intensive longitudinal or ML components.
+Substantive work on suicide risk assessment, prediction, and intervention in children and adolescents using intensive longitudinal, EMA, and passive sensing data. Prioritizes short-timescale within-person risk processes and clinically validated models.
 
-Keywords: suicid, self-harm, self harm, self-injur, NSSI, crisis, overdose, means safety
-Minimum score: 0.55
-Maximum items: 20
-
-### Intensive longitudinal & sensing
-
-EMA and ESM, experience sampling, digital phenotyping, passive smartphone or wearable sensing, biosensors, actigraphy, measurement-burst designs, JITAI and micro-randomized trials, and real-time monitoring. Use this when the design is the story.
-
-Keywords: ecological momentary, EMA, experience sampling, digital phenotyp, passive sensing, wearable, actigraph, smartphone, sensor, just-in-time, micro-randomiz, intensive longitudinal, real-time, measurement burst
+Keywords: suicid, adolescent, pediatric, youth, ecological momentary assessment, EMA, digital phenotyping, passive sensing, intensive longitudinal data, ILD, suicide risk prediction, self-harm, NSSI, momentary assessment
 Minimum score: 0.6
 Maximum items: 15
 
-### ML & dynamical systems methods
+### Dynamical Systems Machine Learning Methods
 
-Machine learning, prediction modeling, dynamical systems, nonlinear time series, idiographic modeling, early warning signals, network psychometrics, longitudinal causal inference, calibration, validation and generalization. Use this when the method is the contribution, including strong methods work outside psychiatry that plausibly transfers to intensive longitudinal data.
+Technical advances in machine learning and dynamical systems for intensive longitudinal time series, including idiographic modeling, state-space models, nonlinear dynamics, and early warning signals. Includes non-suicide applications when methods transfer to short-timescale risk modeling.
 
-Keywords: machine learning, deep learning, dynamical, time series, prediction model, predictive model, network analysis, idiographic, person-specific, state space, early warning, calibration, external validation, neural network, algorithm, bayesian
-Minimum score: 0.65
+Keywords: dynamical systems, time series modeling, idiographic, person-specific, state-space, nonlinear dynamics, early warning signal, machine learning, intensive longitudinal data, ILD, ecological momentary assessment, EMA, within-person, dynamic modeling
+Minimum score: 0.6
 Maximum items: 15
 
-### Adjacent mental health, genetics & neurobiology
+### JITAI Validation and Calibration
 
-Good psychiatry, clinical psychology, or child and adolescent mental health work fitting none of the above; plus psychiatric genetics and neurobiology (GWAS, polygenic scores, gene-environment interaction, epigenetics, neuroimaging of adolescent development, biomarkers, and mechanistic work on stress, reward, or impulsivity systems relevant to self-harm risk). Genetics and neuroimaging need a human psychiatric or self-harm phenotype.
+Just-in-time adaptive interventions, micro-randomized trials, and rigorous validation of clinical prediction models including calibration, external validation, generalizability, and handling rare events and class imbalance. Emphasizes honest reporting and replication over overfit performance claims.
 
-Keywords: GWAS, polygenic, genome-wide, epigenet, methylation, neuroimaging, MRI, biomarker, heritab, gene-environment, cortical, amygdala, HPA axis
-Minimum score: 0.62
-Maximum items: 8
+Keywords: just-in-time adaptive intervention, JITAI, micro-randomized trial, MRT, calibration, external validation, generalizability, clinical prediction model, class imbalance, rare event, replication, predictive performance, measurement reliability, validation
+Minimum score: 0.6
+Maximum items: 15
+
+### Adjacent Youth Mental Health
+
+Broader nearby work on adolescent mental health, affect dynamics, emotion regulation, and digital interventions that informs suicide research but is not suicide-specific or methods-focused. Catches relevant developmental and clinical science using similar longitudinal and sensing data.
+
+Keywords: adolescent mental health, emotion regulation, affect dynamics, depression, anxiety, digital intervention, mobile health, mHealth, wearable, biosensor, smartphone sensing, youth mental health, psychological intervention, longitudinal
+Minimum score: 0.65
+Maximum items: 15
 
 ## Keywords
 
 <!-- Extra words and phrases that mark a paper as worth a look. -->
-- suicide
-- suicidal ideation
-- suicidal behavior
+- suicidality
 - suicide attempt
-- self-harm
-- non-suicidal self-injury
-- NSSI
-- self-injurious
-- crisis
-- safety planning
-- suicide prevention
-- adolescent
-- adolescence
-- youth
-- pediatric
-- child
-- teen
-- ecological momentary assessment
+- suicidal ideation
+- children
+- adolescents
 - EMA
-- experience sampling
-- intensive longitudinal
+- ecological momentary assessment
 - digital phenotyping
 - passive sensing
-- wearable
-- biosensor
-- actigraphy
-- smartphone sensing
-- real-time monitoring
-- just-in-time adaptive intervention
-- JITAI
-- micro-randomized
+- wearable sensors
 - machine learning
-- deep learning
-- predictive model
-- risk prediction
-- prediction model
-- classifier
-- natural language processing
-- large language model
 - dynamical systems
-- nonlinear dynamics
-- early warning signal
-- critical slowing
-- state space
 - time series
-- idiographic
-- person-specific
-- network analysis
-- multilevel model
-- DSEM
-- latent state
+- idiographic modeling
+- early warning signals
+- JITAI
+- micro-randomized trials
 - calibration
 - external validation
-- generalizability
-- class imbalance
-- measurement burst
-- mental health
-- psychiatry
-- depression
-- mood
+- intensive longitudinal data
 
 ## Prioritize
 
 <!-- What should push a paper's score up. -->
-- Pediatric, adolescent, or youth samples.
-- Intensive longitudinal designs: EMA, ESM, passive sensing, wearables, measurement burst.
-- Machine learning and dynamical systems contributions, especially technical advances.
-- External validation, replication, out-of-sample or multi-site performance.
-- Honest handling of rare events, class imbalance, calibration, and uncertainty.
-- Prospective designs and preregistration.
-- Intervention and prevention trials, including JITAI and micro-randomized trials.
+- pediatric and adolescent populations
+- EMA and intensive longitudinal data
+- digital phenotyping and passive sensing
+- machine learning and dynamical systems modeling
+- idiographic and within-person short-timescale processes
+- external validation and calibration
+- JITAI and micro-randomized trials
 
 ## Deprioritize
 
 <!-- What should push a paper's score down. -->
-- Cross-sectional, self-report-only studies with no methodological contribution.
-- Small-N single-site studies presented as predictive breakthroughs.
-- Papers reporting only AUC, with no calibration or external validation, when framed as clinically actionable.
-- Pharmacology, immunology, or molecular work with no link to psychiatric phenotypes.
+- adult-only samples without youth relevance
+- cross-sectional designs without longitudinal data
+- unvalidated overfit prediction models
+- retrospective chart review without EMA or sensing
+- pharmacological trials unrelated to digital methods
 
 ## PubMed searches
 
@@ -159,6 +120,11 @@ Maximum items: 8
 - Quant methods journals | "Behav Res Methods"[Journal] OR "Psychometrika"[Journal] OR "Multivariate Behav Res"[Journal] OR "Psychol Methods"[Journal] OR "Struct Equ Modeling"[Journal]
 - Nature family safety net | ("Nat Mach Intell"[Journal] OR "NPJ Ment Health Res"[Journal] OR "Nat Ment Health"[Journal] OR "Nat Comput Sci"[Journal] OR "Nat Rev Psychol"[Journal] OR "Mol Psychiatry"[Journal] OR "Transl Psychiatry"[Journal] OR "Neuropsychopharmacology"[Journal]) AND (suicid*[tiab] OR "mental health"[tiab] OR psychiatr*[tiab] OR adolescen*[tiab] OR "machine learning"[tiab] OR "time series"[tiab] OR longitudinal[tiab] OR predict*[tiab])
 - Blocked psychiatry journals | ("J Child Psychol Psychiatry"[Journal] OR "World Psychiatry"[Journal] OR "Am J Psychiatry"[Journal] OR "Psychiatr Serv"[Journal] OR "J Am Med Inform Assoc"[Journal]) AND (suicid*[tiab] OR "self-harm"[tiab] OR "self-injury"[tiab] OR adolescen*[tiab] OR youth[tiab] OR "machine learning"[tiab] OR "ecological momentary"[tiab] OR "digital phenotyping"[tiab] OR wearable*[tiab] OR predict*[tiab] OR longitudinal[tiab])
+- Youth Suicide EMA | (suicid*[tiab] OR "Suicide"[MeSH Terms] OR "Suicidal Ideation"[MeSH Terms]) AND ("ecological momentary assessment"[tiab] OR EMA[tiab] OR "digital phenotyping"[tiab] OR "passive sensing"[tiab]) AND (adolescent[tiab] OR pediatric[tiab] OR youth[tiab] OR child*[tiab])
+- ILD Dynamical Systems Methods | ("intensive longitudinal"[tiab] OR "ecological momentary assessment"[tiab] OR EMA[tiab]) AND ("dynamical systems"[tiab] OR "state-space"[tiab] OR "nonlinear dynamics"[tiab] OR "early warning signal"[tiab] OR "early warning signals"[tiab] OR idiographic[tiab]) AND ("machine learning"[tiab] OR "time series"[tiab] OR "person-specific"[tiab] OR "within-person"[tiab])
+- JITAI and Micro-Randomized Trials | ("just-in-time adaptive intervention"[tiab] OR "just-in-time adaptive interventions"[tiab] OR JITAI[tiab] OR "micro-randomized trial"[tiab] OR "micro-randomized trials"[tiab] OR microrandomized[tiab]) AND (suicid*[tiab] OR "mental health"[tiab] OR adolescent[tiab] OR depression[tiab])
+- Suicide Prediction Validation | ("suicide risk"[tiab] OR "suicidal ideation"[tiab] OR "suicide attempt"[tiab]) AND ("prediction model"[tiab] OR "machine learning"[tiab] OR "risk prediction"[tiab]) AND (calibration[tiab] OR "external validation"[tiab] OR generalizability[tiab] OR validation[tiab]) AND (adolescent[tiab] OR youth[tiab] OR pediatric[tiab])
+- Youth Digital Phenotyping Suicide | ("digital phenotyping"[tiab] OR "passive sensing"[tiab] OR "smartphone sensing"[tiab] OR wearable*[tiab]) AND (suicid*[tiab] OR "self-harm"[tiab] OR "non-suicidal self-injury"[tiab]) AND (adolescent[tiab] OR youth[tiab] OR pediatric[tiab])
 
 ## Feeds
 
