@@ -1,8 +1,15 @@
 name: Draft my settings
 
+# CANARY COPY (Sam's digest only): runs the newest engine code (main), so every change
+# reaches Sam before anyone else. Everyone else's copy runs v1. After a good run here,
+# promote with:  git tag -f v1   then   git push -f origin v1
+
 # Reads your research description and journals in my-digest.md, drafts everything else,
 # checks every journal and search against PubMed, and opens a pull request for you to
-# review. Nothing changes until you merge it. You can run this again any time.
+# review. Nothing changes until you merge it.
+#
+# Running it again later redrafts your sections and keywords from scratch. Use it for a
+# fresh start, not for small tweaks (edit my-digest.md directly for those).
 
 on:
   workflow_dispatch:
@@ -13,5 +20,7 @@ permissions:
 
 jobs:
   draft:
-    uses: SamSievertsen/tocify-engine/.github/workflows/draft-settings.yml@v1
+    uses: SamSievertsen/tocify-engine/.github/workflows/draft-settings.yml@main
+    with:
+      engine_ref: main
     secrets: inherit
