@@ -1,5 +1,9 @@
 name: Weekly digest
 
+# CANARY COPY (Sam's digest only): runs the newest engine code (main), so every change
+# reaches Sam before anyone else. Everyone else's copy runs v1. After a good run here,
+# promote with:  git tag -f v1   then   git push -f origin v1
+
 # Builds your digest every Monday and publishes it to your website.
 # All the work happens in the shared tocify engine, so fixes reach you automatically.
 # You should never need to edit this file.
@@ -30,8 +34,9 @@ concurrency:
 
 jobs:
   digest:
-    uses: SamSievertsen/tocify-engine/.github/workflows/run-digest.yml@v1
+    uses: SamSievertsen/tocify-engine/.github/workflows/run-digest.yml@main
     with:
+      engine_ref: main
       dry_run: ${{ inputs.practice_run == true }}
       publish_only: ${{ inputs.website_only == true }}
     secrets: inherit
